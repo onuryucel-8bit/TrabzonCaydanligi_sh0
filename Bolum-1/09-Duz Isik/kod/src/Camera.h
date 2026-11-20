@@ -14,6 +14,8 @@ public:
 	float m_yav;
 	float m_pitch;
 
+	float m_rotSpeed = 30.0f;
+	float m_speed = 1000.0f;
 private:
 
 };

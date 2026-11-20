@@ -1,3 +1,5 @@
+20.11.2026 isigi duzelttim derinlik icin sdl_init yapmak lazimmis derinligi 32 bite cektim iyi gibi
+
 10.11.2026 imgui cmake sdl-glfw icin ayar eklendi varsayilan olarak sdl-imgui bagliyor
 
 02.11.2026 70~60fps sponza simdilik yeterli

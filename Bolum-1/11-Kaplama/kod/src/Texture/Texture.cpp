@@ -1,0 +1,46 @@
+#include "Texture.h"
+
+void Texture::generate()
+{         
+    glad_glGenTextures(1, &m_id);   
+}
+
+void Texture::loadTexture(std::string path)
+{
+    path = cmake_PROJECT_KAPLAMALAR + path;
+
+    int width, height, nrChannels;
+    uint8_t* data = stbi_load(path.c_str(), &width, &height, &nrChannels, 0);
+
+    // set the texture wrapping parameters
+    glad_glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);	// set texture wrapping to GL_REPEAT (default wrapping method)
+    glad_glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
+    // set texture filtering parameters
+    glad_glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+    glad_glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+
+    glad_glBindTexture(GL_TEXTURE_2D, m_id);
+
+    if (data == nullptr)
+    {
+        spdlog::error("Kaplama yolu hatali veya boyle bir dosya YOK! {}", path);
+    }
+
+    /*
+    -
+    -mipmap seviyesi
+    -kaplama formati
+    -kaplama genisligi
+    -kaplama yuksekligi
+    -0
+    -format
+    -kaplama veri tipi
+    -veri
+    */
+    GLenum format = (nrChannels == 4) ? GL_RGBA : GL_RGB;
+
+    glad_glTexImage2D(GL_TEXTURE_2D, 0, format, width, height, 0, format, GL_UNSIGNED_BYTE, data);
+    glad_glGenerateMipmap(GL_TEXTURE_2D);
+
+    stbi_image_free(data);
+}

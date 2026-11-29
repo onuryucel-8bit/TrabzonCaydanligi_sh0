@@ -1,3 +1,22 @@
+21.11.2026 
+
+bu fonsiyon icersindeki model yukleme fonksiyon parametresinde hata varmis
+loadObj(modeller[currentItemIndex]);
+
+
+```cpp
+drawImgui();
+
+	//secilen objenin indeksini al
+	if (ImGui::Selectable(modeller[n].c_str(), is_selected))
+	{
+		currentItemIndex = n;
+
+		std::vector<Vertex> vertices = loadObj(modeller[currentItemIndex]);
+		mesh.updateVBO(vertices);                
+	}
+```
+
 20.11.2026 isigi duzelttim derinlik icin sdl_init yapmak lazimmis derinligi 32 bite cektim iyi gibi
 
 10.11.2026 imgui cmake sdl-glfw icin ayar eklendi varsayilan olarak sdl-imgui bagliyor
@@ -135,6 +154,14 @@ software renderer(yazılım tabanlı çizim) denilen zamazingoyu Türkçeye çev
 - 04-Cizgi Algoritmalari/ diger algoritmalari ekle
 
 <h2>kaynakca</h2>
+
+https://github.com/OGRECave/ogre/tree/master
+
+https://www.rastertek.com/tutindex.html
+
+https://webgl2fundamentals.org
+
+https://www.cosmiclearn.com/opengl/index.php
 
 https://sibras.github.io/OpenGL4-Tutorials/docs/Tutorials/01-Tutorial1/
 

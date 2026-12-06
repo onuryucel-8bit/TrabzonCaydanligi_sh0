@@ -1,0 +1,8 @@
+-void VertexBufferObject::getData()
+fonksiyonu eklendi
+kubun x,y,z pozisyon bilgisini ekrana yaziyor
+
+-ucgen verisini elle atarken CCW saat yonunun tersinde koy
+
+-texture/enum class TextureFilter : GLint eklendi 
+void Texture::loadTexture(std::string path, TextureFilter minFilter, TextureFilter maxFilter)

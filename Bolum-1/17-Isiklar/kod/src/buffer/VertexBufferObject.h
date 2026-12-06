@@ -16,5 +16,5 @@ public:
 
 	void unbind();
 
-	GLuint m_id;
+	GLuint m_id = 0;
 };

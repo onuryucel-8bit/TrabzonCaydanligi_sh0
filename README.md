@@ -1,3 +1,17 @@
+07.12.2026 hee simdi aklima geldi stb yerine sdl_image kullanilabilir neyse
+
+30.11.2026 isiklari kalitimsal ayirmak pek mantikli gozukmuyor
+su daha iyi olabilir ve isiklar size_t id eklenmesi
+
+LightManager
+{
+	std::vector<PointLight> list1;
+	std::vector<SpotLight> list2;
+	...
+
+	get/set();
+}
+
 21.11.2026 
 
 bu fonsiyon icersindeki model yukleme fonksiyon parametresinde hata varmis
@@ -155,17 +169,12 @@ software renderer(yazılım tabanlı çizim) denilen zamazingoyu Türkçeye çev
 
 <h2>kaynakca</h2>
 
-https://github.com/OGRECave/ogre/tree/master
 
-https://www.rastertek.com/tutindex.html
+https://ahbejarano.gitbook.io/lwjglgamedev
 
-https://webgl2fundamentals.org
 
-https://www.cosmiclearn.com/opengl/index.php
 
 https://sibras.github.io/OpenGL4-Tutorials/docs/Tutorials/01-Tutorial1/
-
-https://gist.github.com/MangaD/1fad63756ad8c946ce01dd1d52eff173
 
 https://www.youtube.com/watch?v=Y_vvC2G7vRo&list=PLEETnX-uPtBUbVOok816vTl1K9vV1GgH5
 
@@ -179,23 +188,17 @@ https://www.geeksforgeeks.org/dsa/back-face-detection-method/
 
 #### [The Math of Computer Graphics - TEXTURES and SAMPLERS](https://www.youtube.com/watch?v=DuQDx0ZIxa8)
 
-https://www.youtube.com/watch?v=f4s1h2YETNY&t=175s
 
-https://inspirnathan.com/posts/47-shadertoy-tutorial-part-1/
 
-https://www.youtube.com/watch?v=JjzAMS1ihZI
+
 
 https://en.wikipedia.org/wiki/Guard-band_clipping
 
 https://hambup.me/pipeline/01_framebuffer/
 
-https://www.youtube.com/@LucianCiobanu
-
 https://www.youtube.com/watch?v=ih20l3pJoeU&t=970s
 
 https://plaut.github.io/fisheye_tutorial/
-
-https://www.youtube.com/@Dr.Vlasanek
 
 https://gabrielgambetta.com/computer-graphics-from-scratch/
 
@@ -203,17 +206,36 @@ https://www.youtube.com/watch?v=qRdjl7oj9Mo
 
 https://www.youtube.com/watch?v=nvWDgBGcAIM
 
-https://learnopengl.com/Introduction
-
 https://natethegreat2525.github.io/projects/software_renderer/main/
 
 https://www.youtube.com/watch?v=LmQKZmQh1ZQ&list=PLpM-Dvs8t0Va-Gb0Dp4d9t8yvNFHaKH6N
 
-https://github.com/ssloy/tinyrenderer
 
-https://pikuma.com/courses/learn-3d-computer-graphics-programming
 
-https://www.scratchapixel.com
 
-https://www.youtube.com/watch?v=qSrGbVxCYeo&list=WL&index=5&t=505s
+
+| Link | Ne icin Kullandim |
+|----------|----------|
+| [learnOpenGL](https://learnopengl.com/Introduction)      						 | OpenGL| 
+| [Ayhan Kayar](https://www.youtube.com/watch?v=_MhmHNbnhSs&list=PLIM5iw4GHbNW2nleNK5XIvyhZzGiaiBfp) | OpenGL |
+| [TinyRenderer](https://github.com/ssloy/tinyrenderer)    						 | Yazilimsal goruntuleme |
+| [Pikuma 3D](https://pikuma.com/courses/learn-3d-computer-graphics-programming) | Yazilimsal goruntuleme|
+| [Dr.Vlasanek](https://www.youtube.com/@Dr.Vlasanek) 							 | Yazilimsal goruntuleme |
+| [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY&t=175s) | Shader |
+| [programmingcreatively](https://www.programmingcreatively.com/opengl-tutorial-1-qs.php)    | OpenGL |
+| [cosmiclearn](https://www.cosmiclearn.com/opengl/index.php) 						         | OpenGL |
+| [Jamie King](https://www.youtube.com/watch?v=6c1QYZAEP2M&list=PLRwVmtr-pp06qT6ckboaOhnm9FxmzHpbY) | OpenGL |
+| [rastertek](https://www.rastertek.com/tutindex.html) 										 | OpenGL |
+| [LucianCiobanu](https://www.youtube.com/@LucianCiobanu)						 | Yazilimsal goruntuleme|
+| [inspirnathan](https://inspirnathan.com/posts/47-shadertoy-tutorial-part-1/)				 | Shader |
+| [webgl2fundamentals](https://webgl2fundamentals.org)														 | "OpenGL" |
+| [ThinMatrix](https://www.youtube.com/watch?v=VS8wlS9hF8E&list=PLRIWtICgwaX0u7Rf9zkZhLoLuZVfUksDP) | OpenGL |
+| [Comprehensive Guide to SIMD in C++](https://gist.github.com/MangaD/1fad63756ad8c946ce01dd1d52eff173) | Yazilimsal goruntuleme/optimizasyon|
+| [Ogre3D](https://github.com/OGRECave/ogre/tree/master) | OpenGL soyutlama yapisi icin |
+| [GhostDevLab](https://www.youtube.com/@GhostDevLab) | Yazilimsal goruntuleme|
+| [Rendering a 3D thing totally from scratch](https://www.youtube.com/watch?v=qSrGbVxCYeo&list=WL&index=6&t=505s) | Yazilimsal goruntuleme|
+| [scratchapixel](https://www.scratchapixel.com) | Yazilimsal goruntuleme|
+
+
+
 

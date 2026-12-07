@@ -5,6 +5,9 @@ Mesh::Mesh()
     m_rot = { 0,0,0 };
     m_pos = { 0,0,0 };
     m_scale = { 1,1,1 };
+
+    vao.m_id = 0;
+    vbo.m_id = 0;
 }
 
 Mesh::Mesh(Mesh&& other) noexcept
@@ -72,20 +75,4 @@ void Mesh::updateVBO(std::vector<Vertex>& vertices)
     vbo.loadData(vertices.size() * sizeof(Vertex), vertices.data());
     
     vbo.unbind();
-}
-
-void Mesh::draw(Shader& shader, GLenum mode)
-{
-    
-    /*glad_glUseProgram(shader.m_programId);
-
-    glad_glBindVertexArray(vao.m_id);
-
-    if (mode == GL_TRIANGLES)
-    {
-        RenderState::m_drawCalls++;
-        RenderState::m_triangle += m_count / 3;
-    }
-
-    glad_glDrawArrays(mode, 0, m_count);*/
 }

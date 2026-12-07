@@ -11,18 +11,18 @@ void LightManager::add(PointLight pointLight)
 	m_pointLights.push_back(pointLight);
 
 	//isigin nerde oldugu gostermeye yarayan isik modellerini yukle
-	Renderable marker;
-	marker.init("Kure.obj", m_meshShader);
+	//Renderable marker;
+	//marker.init("Kure.obj", m_meshShader);
 	
-	marker.m_mesh.m_scale = glm::vec3(0.05f);
-	marker.m_mesh.m_pos = pointLight.m_pos;
+	//marker.m_mesh.m_scale = glm::vec3(0.05f);
+	//marker.m_mesh.m_pos = pointLight.m_pos;
 
-	m_pointlightMarkers.emplace_back(std::move(marker));
+	//m_pointlightMarkers.emplace_back(std::move(marker));
 }
 
 void LightManager::drawMarkers(glm::mat4x4 viewMatrix, glm::mat4x4 projection)
 {
-	for (size_t i = 0; i < m_pointlightMarkers.size(); i++)
+	/*for (size_t i = 0; i < m_pointlightMarkers.size(); i++)
 	{
 		Renderable& marker = m_pointlightMarkers[i];
 
@@ -37,7 +37,7 @@ void LightManager::drawMarkers(glm::mat4x4 viewMatrix, glm::mat4x4 projection)
 		m_meshShader.setUniform(u_transform, MVP);
 
 		marker.draw(viewMatrix, projection, GL_TRIANGLES);
-	}	
+	}	*/
 }
 
 void LightManager::init()

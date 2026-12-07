@@ -12,3 +12,5 @@
 
 #define u_model "u_model"
 #define u_isik "u_isik"
+
+#define u_color "u_color"

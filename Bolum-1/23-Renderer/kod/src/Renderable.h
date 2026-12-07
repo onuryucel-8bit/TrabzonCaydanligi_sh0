@@ -36,11 +36,13 @@ public:
 	void init(fs::path vertex, fs::path fragment, std::vector<Vertex>& vertices);
 	void init(fs::path vertex, fs::path fragment, std::string model, std::string diffuse, std::string spec);
 
-	void draw(glm::mat4x4& view, glm::mat4x4& projection, GLenum drawMode);
+	virtual void draw(glm::mat4x4 view, glm::mat4x4& projection) = 0;
 
+protected:
 	Mesh m_mesh;
 	Shader* m_shader = nullptr;
 	Material* m_material = nullptr;
+	MaterialType m_materialType = MaterialType::None;
 
 private:
 

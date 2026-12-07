@@ -63,7 +63,7 @@ void Renderable::init(std::string model, std::string diffuse, std::string spec, 
     m_shader = &shader;
 
     m_material = new Material();
-    m_material->m_type = MaterialType::Light;
+    m_materialType = MaterialType::Light;
 
     //TODO surayi duzelt, id kurucuda olustursun
     m_material->m_diffuse.generate();
@@ -85,7 +85,7 @@ void Renderable::init(fs::path vertex, fs::path fragment, std::string texture, s
 
     //material olustur
     m_material = new Material();
-    m_material->m_type = MaterialType::Textured;
+    m_materialType = MaterialType::Textured;
 
     //kaplamayi olustur ve yukle
     m_material->m_diffuse.generate();
@@ -128,41 +128,4 @@ void Renderable::init(fs::path vertex, fs::path fragment, std::string model, std
 
     m_material->m_specular.generate();
     m_material->m_specular.loadTexture(spec);
-}
-
-void Renderable::draw(glm::mat4x4& view, glm::mat4x4& projection, GLenum drawMode)
-{
-    glad_glUseProgram(m_shader->m_programId);
-
-    if (m_material != nullptr)
-    {
-        switch (m_material->m_type)
-        {
-        case MaterialType::None:
-            break;
-
-        case MaterialType::Textured:
-            m_shader->setUniform(u_texture, 0);
-            m_material->m_diffuse.bind(0);
-            break;
-
-        case MaterialType::Light:                        
-            m_shader->setUniform("u_material.m_diffuse", 0);
-            m_material->m_diffuse.bind(0);
-            
-            m_shader->setUniform("u_material.m_specular", 1);
-            m_material->m_specular.bind(1);           
-            break;
-        }
-    }        
-
-    glad_glBindVertexArray(m_mesh.vao.m_id);
-
-    if (drawMode == GL_TRIANGLES)
-    {
-        RenderState::m_drawCalls++;
-        RenderState::m_triangle += m_mesh.m_count / 3;
-    }
-
-    glad_glDrawArrays(drawMode, 0, m_mesh.m_count);    
 }

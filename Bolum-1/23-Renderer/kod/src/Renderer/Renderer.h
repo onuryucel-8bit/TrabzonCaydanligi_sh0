@@ -10,6 +10,10 @@ class Renderer
 public:
 	void clearColorBuffer(float r, float g, float b, float a);
 	void clear();
+
+	//derinlik tamponunu ac
+	void enableDepth();
+
 	void draw(Renderable& object);
 
 	Camera m_camera;

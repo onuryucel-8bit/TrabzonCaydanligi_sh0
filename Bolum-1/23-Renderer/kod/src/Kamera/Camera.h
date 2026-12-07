@@ -14,8 +14,8 @@ public:
 	glm::mat4x4 getView();
 		
 	glm::vec3 m_position = { 0,0,0 };
-	glm::vec3 m_direction = { 0,0,0 };
-	glm::vec3 m_forwardVel = { 0,0,0 };
+	glm::vec3 m_direction;
+	glm::vec3 m_forwardVel;
 	float m_yav = 0;
 	float m_pitch = 0;
 

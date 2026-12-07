@@ -22,7 +22,6 @@ public:
 
 	void loadMesh(std::vector<Vertex>&& vertices);
 	void updateVBO(std::vector<Vertex>& vertices);
-	void draw(Shader& shader, GLenum mode = GL_TRIANGLES);
 
 	//std::vector<Vertex> m_vertices;
 	

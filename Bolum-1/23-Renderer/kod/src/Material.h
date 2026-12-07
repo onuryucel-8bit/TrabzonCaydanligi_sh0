@@ -22,6 +22,6 @@ struct Material
     Texture m_specular;
 
     float m_shininess = 0;
-
-    MaterialType m_type = MaterialType::None;
+    //..disarda kalsin
+    //MaterialType m_type = MaterialType::None;
 };

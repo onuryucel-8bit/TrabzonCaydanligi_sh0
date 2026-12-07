@@ -1,5 +1,11 @@
 #include "Application.h"
 
+Application::Application()
+    :m_window(new Window(800, 600, "Trabzon Caydanligi"))
+{
+    
+}
+
 void Application::run()
 {
     if (init() == false)
@@ -35,7 +41,7 @@ void Application::run()
         draw();
         drawImgui();
 
-        SDL_GL_SwapWindow(m_window.m_window);
+        SDL_GL_SwapWindow(m_window->m_window);
 
         RenderState::reset();
     }
@@ -46,18 +52,22 @@ void Application::draw()
     m_renderer.clearColorBuffer(0.1f, 0.1f, 0.1f, 1.0f);
     m_renderer.clear();
 
-    glm::mat4x4 view = m_camera.getView();
+    //glm::mat4x4 view = m_renderer.m_camera.getView();
     //m_mazgal.draw(view, m_projection, GL_LINES);
      
-    //kubu ciz
-    m_object.draw(view, m_projection, GL_TRIANGLES);    
+    //m_renderer.draw(m_mazgal, GL_LINES);
 
-    glad_glDisable(GL_CULL_FACE);
+    //kubu ciz
+    //m_renderer.draw(m_object, GL_TRIANGLES);        
+
+    m_renderer.draw(m_cube);    
+
+    //glad_glDisable(GL_CULL_FACE);
     //cimen ciz
-    m_cimen.draw(view, m_projection, GL_TRIANGLES);
-    glad_glEnable(GL_CULL_FACE);
+    //m_cimen.draw(view, m_projection, GL_TRIANGLES);
+    //glad_glEnable(GL_CULL_FACE);
       
-    isik.drawMarkers(view, m_projection);    
+    //isik.drawMarkers(view, m_projection);    
 }
  
 void Application::drawImgui()
@@ -125,8 +135,8 @@ void Application::drawImgui()
     ImGui::Begin("Ucak Motoru");
 
     ImGui::Text("FPS %f", FPS);
-    ImGui::SliderFloat("znear", &m_camera.m_znear, 0.5f, 10.0f);
-    ImGui::SliderFloat("zfar", &m_camera.m_zfar, 10.0f, 1000.0f);
+    ImGui::SliderFloat("znear", &m_renderer.m_camera.m_znear, 0.5f, 10.0f);
+    ImGui::SliderFloat("zfar", &m_renderer.m_camera.m_zfar, 10.0f, 1000.0f);
     ImGui::Text("drawCalls %d", RenderState::m_drawCalls);
     ImGui::Text("triangle %d", RenderState::m_triangle);
 
@@ -138,11 +148,16 @@ void Application::drawImgui()
     //===================================================//
     ImGui::Begin("Kamera");
 
-    ImGui::Text("Kamera.x %f \nKamera.y %f \nKamera.z %f \nKamera.pitch %f \nKamera.yav %f", m_camera.m_position.x, m_camera.m_position.y, m_camera.m_position.z, m_camera.m_pitch, m_camera.m_yav);
+    ImGui::Text("Kamera.x %f \nKamera.y %f \nKamera.z %f \nKamera.pitch %f \nKamera.yav %f", 
+        m_renderer.m_camera.m_position.x, 
+        m_renderer.m_camera.m_position.y, 
+        m_renderer.m_camera.m_position.z, 
+        m_renderer.m_camera.m_pitch, 
+        m_renderer.m_camera.m_yav);
 
 
-    ImGui::SliderFloat("hiz", &m_camera.m_speed, 1.0f, 50000.0f);
-    ImGui::SliderFloat("donus hizi", &m_camera.m_rotSpeed, 1.0f, 350.0f);
+    ImGui::SliderFloat("hiz", &m_renderer.m_camera.m_speed, 1.0f, 50000.0f);
+    ImGui::SliderFloat("donus hizi", &m_renderer.m_camera.m_rotSpeed, 1.0f, 350.0f);
 
     ImGui::End();
 
@@ -235,30 +250,30 @@ void Application::drawImgui()
 
     if (ImGui::Button("R##0"))
     {
-        m_object.m_mesh.m_pos = glm::vec3(0);
+        m_cube.setPosition() = glm::vec3(0);
     }
     
-    ImGui::DragFloat("pozisyon.x", &m_object.m_mesh.m_pos.x, 0.1f);
-    ImGui::DragFloat("pozisyon.y", &m_object.m_mesh.m_pos.y, 0.1f);
-    ImGui::DragFloat("pozisyon.z", &m_object.m_mesh.m_pos.z, 0.1f);
+    ImGui::DragFloat("pozisyon.x", &m_cube.setPosition().x, 0.1f);
+    ImGui::DragFloat("pozisyon.y", &m_cube.setPosition().y, 0.1f);
+    ImGui::DragFloat("pozisyon.z", &m_cube.setPosition().z, 0.1f);
     
     if (ImGui::Button("R##1"))
     {
-        m_object.m_mesh.m_scale = glm::vec3(1);
+        m_cube.setScale() = glm::vec3(1);
     }
     
-    ImGui::DragFloat("olcek.x", &m_object.m_mesh.m_scale.x, 0.1f);
-    ImGui::DragFloat("olcek.y", &m_object.m_mesh.m_scale.y, 0.1f);
-    ImGui::DragFloat("olcek.z", &m_object.m_mesh.m_scale.z, 0.1f);
+    ImGui::DragFloat("olcek.x", &m_cube.setScale().x, 0.1f);
+    ImGui::DragFloat("olcek.y", &m_cube.setScale().y, 0.1f);
+    ImGui::DragFloat("olcek.z", &m_cube.setScale().z, 0.1f);
     
     if (ImGui::Button("R##2"))
     {
-        m_object.m_mesh.m_rot = glm::vec3(0);
+        m_cube.setRot() = glm::vec3(0);
     }
     
-    ImGui::SliderFloat("alfa.x", &m_object.m_mesh.m_rot.x, -360.0f, 360.0f);
-    ImGui::SliderFloat("alfa.y", &m_object.m_mesh.m_rot.y, -360.0f, 360.0f);
-    ImGui::SliderFloat("alfa.z", &m_object.m_mesh.m_rot.z, -360.0f, 360.0f);
+    ImGui::SliderFloat("alfa.x", &m_cube.setRot().x, -360.0f, 360.0f);
+    ImGui::SliderFloat("alfa.y", &m_cube.setRot().y, -360.0f, 360.0f);
+    ImGui::SliderFloat("alfa.z", &m_cube.setRot().z, -360.0f, 360.0f);
     
     ImGui::End();
     //===================================================//
@@ -270,33 +285,33 @@ void Application::drawImgui()
 
 void Application::update(float dt)
 {
-    m_projection = glm::perspective(m_camera.m_FOV, static_cast<float>(m_window.width) / static_cast<float>(m_window.height), m_camera.m_znear, m_camera.m_zfar);
+    m_renderer.m_projection = glm::perspective(m_renderer.m_camera.m_FOV, static_cast<float>(m_window->width) / static_cast<float>(m_window->height), m_renderer.m_camera.m_znear, m_renderer.m_camera.m_zfar);
 
-    glm::mat4x4 viewMatrix = m_camera.getView();
-    glm::mat4x4 transform = m_projection * viewMatrix;
+    // glm::mat4x4 viewMatrix = m_renderer.m_camera.getView();
+    //glm::mat4x4 transform = m_projection * viewMatrix;
 
-    //mazgal
-    glm::mat4x4 model = m_mazgal.getModelMatrix();
-    glad_glUseProgram(m_mazgal.m_shader->m_programId);
+    ////mazgal
+    //glm::mat4x4 model = m_mazgal.getModelMatrix();
+    //glad_glUseProgram(m_mazgal.m_shader->m_programId);
 
-    m_mazgal.m_shader->setUniform(u_transform, transform * model);
-    
-    //cimen
-    glad_glUseProgram(m_cimen.m_shader->m_programId);
-    model = m_cimen.getModelMatrix();
-    m_cimen.m_shader->setUniform(u_transform, transform * model);
+    //m_mazgal.m_shader->setUniform(u_transform, transform * model);
+    //
+    ////cimen
+    //glad_glUseProgram(m_cimen.m_shader->m_programId);
+    //model = m_cimen.getModelMatrix();
+    //m_cimen.m_shader->setUniform(u_transform, transform * model);
 
-    //tasima
-    model = m_object.getModelMatrix();
+    ////tasima
+    //model = m_object.getModelMatrix();
 
 
     //------------------------------------------//
         
-    glm::mat3x3 normalMatrix = glm::transpose(glm::inverse(glm::mat3x3(model)));
+    //glm::mat3x3 normalMatrix = glm::transpose(glm::inverse(glm::mat3x3(model)));
 
     //butun isiklar ayni shader i kullaniyor
 
-    isik.update(viewMatrix, m_projection, normalMatrix, m_camera.m_position, model);
+    //isik.update(viewMatrix, m_projection, normalMatrix, m_renderer.m_camera.m_position, model);
 }
 
 void Application::inputs(float dt)
@@ -332,36 +347,36 @@ void Application::inputs(float dt)
                     break;*/
 
             case SDLK_UP:
-                m_camera.m_position.y += dt * m_camera.m_speed;
+                m_renderer.m_camera.m_position.y += dt * m_renderer.m_camera.m_speed;
                 break;
             case SDLK_DOWN:
-                m_camera.m_position.y -= dt * m_camera.m_speed;
+                m_renderer.m_camera.m_position.y -= dt * m_renderer.m_camera.m_speed;
                 break;
 
             case SDLK_C:
-                m_camera.m_pitch -= dt * m_camera.m_rotSpeed;
+                m_renderer.m_camera.m_pitch -= dt * m_renderer.m_camera.m_rotSpeed;
                 break;
 
             case SDLK_V:
-                m_camera.m_pitch += dt * m_camera.m_rotSpeed;
+                m_renderer.m_camera.m_pitch += dt * m_renderer.m_camera.m_rotSpeed;
                 break;
 
             case SDLK_A:
-                m_camera.m_yav += dt * m_camera.m_rotSpeed;
+                m_renderer.m_camera.m_yav += dt * m_renderer.m_camera.m_rotSpeed;
                 break;
 
             case SDLK_D:
-                m_camera.m_yav -= dt * m_camera.m_rotSpeed;
+                m_renderer.m_camera.m_yav -= dt * m_renderer.m_camera.m_rotSpeed;
                 break;
 
             case SDLK_W:
-                m_camera.m_forwardVel = m_camera.m_direction * m_camera.m_speed * dt;
-                m_camera.m_position = m_camera.m_position + m_camera.m_forwardVel;
+                m_renderer.m_camera.m_forwardVel = m_renderer.m_camera.m_direction * m_renderer.m_camera.m_speed * dt;
+                m_renderer.m_camera.m_position = m_renderer.m_camera.m_position + m_renderer.m_camera.m_forwardVel;
                 break;
 
             case SDLK_S:
-                m_camera.m_forwardVel = m_camera.m_direction * m_camera.m_speed * dt;
-                m_camera.m_position = m_camera.m_position - m_camera.m_forwardVel;
+                m_renderer.m_camera.m_forwardVel = m_renderer.m_camera.m_direction * m_renderer.m_camera.m_speed * dt;
+                m_renderer.m_camera.m_position = m_renderer.m_camera.m_position - m_renderer.m_camera.m_forwardVel;
                 break;
 
             case SDLK_ESCAPE:
@@ -392,16 +407,13 @@ void Application::inputs(float dt)
 }
 
 bool Application::init()
-{
-    if (m_window.init(800, 600, "Trabzon Caydanligi") == false)
-    {
-        return false;
-    }
-
-    m_camera.m_pitch = 0.36f;
-    m_camera.m_yav = 0.12f;
-    m_camera.m_position = { -0.55f, 1.71f, -4.0f };
-
+{    
+    m_renderer.m_camera.m_pitch = 0;
+    m_renderer.m_camera.m_yav = 0;
+    m_renderer.m_camera.m_position = glm::vec3(0, 0, -5);
+    
+    m_renderer.enableDepth();
+    
 
     //Mazgal noktalari olusturuluyor
     std::vector<Vertex> mazgalVeri;
@@ -426,7 +438,7 @@ bool Application::init()
         mazgalVeri.push_back(v4);
     }
 
-    m_mazgal.init(shaderPath::standart_vertex, shaderPath::standart_frag, mazgalVeri);
+    //m_mazgal.init(shaderPath::standart_vertex, shaderPath::standart_frag, mazgalVeri);
     
     isik.init();
     
@@ -450,7 +462,7 @@ bool Application::init()
         isik.add(pl);
     }    
 
-    m_object.init(std::string(objPath::kupKaplama_standart1x1),"container2.png","container2_specular.png", isik.m_shader);           
+    //m_object.init(std::string(objPath::kupKaplama_standart1x1),"container2.png","container2_specular.png", isik.m_shader);           
     
     glm::vec2 pos = glm::vec2(1.0f, 2.0f);
     size = 1.0f;
@@ -471,7 +483,7 @@ bool Application::init()
         { glm::vec3(pos.x - size, pos.y - size, 0.0f),  glm::vec3(0, 0, 0), glm::vec2(1.0f, 0.0f) }
     };
 
-    m_cimen.init(shaderPath::blend_vertex, shaderPath::blend_frag, std::string(TexturePath::blending_transparent_window), vert);
+    //m_cimen.init(shaderPath::blend_vertex, shaderPath::blend_frag, std::string(TexturePath::blending_transparent_window), vert);
 
     //m_object.m_mesh.vbo.getData();
 
@@ -485,10 +497,10 @@ void Application::updateProjection(int width, int height)
         return;
     }
 
-    m_window.width = width;
-    m_window.height = height;
+    m_window->width = width;
+    m_window->height = height;
 
     float aspect = static_cast<float>(width) / static_cast<float>(height);
 
-    m_projection = glm::perspective(m_camera.m_FOV, aspect, m_camera.m_znear, m_camera.m_zfar);
+    m_renderer.m_projection = glm::perspective(m_renderer.m_camera.m_FOV, aspect, m_renderer.m_camera.m_znear, m_renderer.m_camera.m_zfar);
 }

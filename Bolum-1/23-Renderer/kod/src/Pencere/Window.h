@@ -5,6 +5,7 @@
 class Window
 {
 public:
+	Window(int width, int height, std::string title);
 	bool init(int width, int height, std::string title);
 
 	SDL_Window* m_window = nullptr;

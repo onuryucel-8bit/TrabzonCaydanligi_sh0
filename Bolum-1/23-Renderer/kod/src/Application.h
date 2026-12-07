@@ -10,13 +10,15 @@
 #include "Texture/Texture.h"
 #include "Renderable.h"
 #include "Renderer/Renderer.h"
-
+#include "Renderer/Cube.h"
 
 #include "Uniforms.h"
 
 class Application
 {
 public:
+	Application();
+
 	void run();
 
 private:
@@ -29,16 +31,16 @@ private:
 
 	void updateProjection(int width, int height);
 
-	Window m_window;
+	Window* m_window;
 
-	Camera m_camera;
-	glm::mat4x4 m_projection;
+	//Camera m_camera;
+	//glm::mat4x4 m_projection;
 		
 	//Mesh m_object;
-	Renderable m_object;
-	Renderable m_mazgal;
+	//Renderable m_object;
+	//Renderable m_mazgal;
 
-	Renderable m_cimen;
+	//Renderable m_cimen;
 	Renderer m_renderer;
 
 	LightManager isik;
@@ -48,7 +50,7 @@ private:
 
 	glm::vec3 m_isikRengi = glm::vec3(1);
 
-	
+	Cube m_cube;
 
 	//=====================================================//
 	//=====================================================//
@@ -91,14 +93,24 @@ private:
 };
 
 /*
-				   ┌────────────────────────────────────────────┐
-				   │  Renderable                                │
-				   │                                            │
-				   └────────────────────────────────────────────┘
+				   ┌──────────────────────────────────────────┐
+				   │                                          │
+				   │  Renderer                                │
+				   │                                          │
+				   └──────────────────────────────────────────┘
+				   ┌──────────────────────────────────────────┐
+				   │                                          │
+				   │  Renderable                              │
+				   │                                          │
+				   └──────────────────────────────────────────┘
+				   ┌──────────────────────────────────────────┐
+				   │  Cube                                    │
+				   │                                          │
+				   └──────────────────────────────────────────┘
 				   ┌──────────────────┐ ┌──────────┐┌─────────┐          ┌───────────────────────┐
-  draw()      ────►│    Mesh          │ │          ││Material │          │    LightManager       │
-cizmi yapan        └──────────────────┘ │ Shader   │└─────────┘          └───────────────────────┘
-fonksiyon burada   ┌───┐ ┌───┐ ┌──────┐ │          │┌─────────┐          ┌─────────┐ ┌───────────┐
+				   │    Mesh          │ │          ││Material │          │    LightManager       │
+				   └──────────────────┘ │ Shader   │└─────────┘          └───────────────────────┘
+				   ┌───┐ ┌───┐ ┌──────┐ │          │┌─────────┐          ┌─────────┐ ┌───────────┐
 				   │VAO│ │VBO│ │Vertex│ │          ││ Texture │          │SpotLight│ │PointLight │
 				   └───┘ └───┘ └──────┘ └──────────┘└─────────┘          └─────────┘ └───────────┘
 */

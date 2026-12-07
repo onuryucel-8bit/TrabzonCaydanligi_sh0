@@ -38,6 +38,7 @@ void Texture::loadTexture(std::string path, TextureFilter minFilter, TextureFilt
     if (data == nullptr)
     {
         spdlog::error("Kaplama yolu hatali veya boyle bir dosya YOK! {}", path);
+        return;
     }
 
     /*

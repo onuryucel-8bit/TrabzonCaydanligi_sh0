@@ -1,0 +1,912 @@
+# Blender 5.1.1 MTL File: 'None'
+# www.blender.org
+
+newmtl +0lab1_comp10e
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0lab1_comp10e.bmp
+
+newmtl +0medkit
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0medkit.bmp
+
+newmtl +0recharge
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0recharge.bmp
+
+newmtl +0~c2a4_cmp1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0~c2a4_cmp1.bmp
+
+newmtl +0~fifts_lght5
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0~fifts_lght5.bmp
+
+newmtl +0~generic85
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0~generic85.bmp
+
+newmtl +0~generic86r
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0~generic86r.bmp
+
+newmtl +0~light4a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+0~light4a.bmp
+
+newmtl +abutton1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+abutton1.bmp
+
+newmtl +abutton2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+abutton2.bmp
+
+newmtl +a~fifts_lght3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/+a~fifts_lght3.bmp
+
+newmtl -0babtech_c5
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/-0babtech_c5.bmp
+
+newmtl -0crete2_flr04
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/-0crete2_flr04.bmp
+
+newmtl -0fifties_w12
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/-0fifties_w12.bmp
+
+newmtl -0out_grnd3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/-0out_grnd3.bmp
+
+newmtl -0out_w3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/-0out_w3.bmp
+
+newmtl aaatrigger
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 0.250000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/aaatrigger.bmp
+
+newmtl babtech_ceil01
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/babtech_ceil01.bmp
+
+newmtl baseflr01
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/baseflr01.bmp
+
+newmtl black
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/black.bmp
+
+newmtl brdly_btile1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/brdly_btile1.bmp
+
+newmtl c1a0_c1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a0_c1.bmp
+
+newmtl c1a0_labflre
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a0_labflre.bmp
+
+newmtl c1a1_flr1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a1_flr1.bmp
+
+newmtl c1a1w1c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a1w1c.bmp
+
+newmtl c1a4_silo2b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a4_silo2b.bmp
+
+newmtl c1a4b_w1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a4b_w1.bmp
+
+newmtl c1a4i_w1b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a4i_w1b.bmp
+
+newmtl c1a4i_w1c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a4i_w1c.bmp
+
+newmtl c1a4tnnl1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c1a4tnnl1.bmp
+
+newmtl c2a1_w1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c2a1_w1.bmp
+
+newmtl c2a4e_w1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c2a4e_w1.bmp
+
+newmtl c2a4x_glu
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c2a4x_glu.bmp
+
+newmtl c3a1_w3c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c3a1_w3c.bmp
+
+newmtl c3a1_w5a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c3a1_w5a.bmp
+
+newmtl c3a1_w5d
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c3a1_w5d.bmp
+
+newmtl c3a2_telepad
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c3a2_telepad.bmp
+
+newmtl c3a2a_tnk1b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/c3a2a_tnk1b.bmp
+
+newmtl crete2_flr01
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete2_flr01.bmp
+
+newmtl crete2_flr03a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete2_flr03a.bmp
+
+newmtl crete2_flr03c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete2_flr03c.bmp
+
+newmtl crete3_ceil02a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete3_ceil02a.bmp
+
+newmtl crete3_flr04
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete3_flr04.bmp
+
+newmtl crete4_flr01
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete4_flr01.bmp
+
+newmtl crete4_stp01
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/crete4_stp01.bmp
+
+newmtl fifties_dr5d
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/fifties_dr5d.bmp
+
+newmtl generic015h
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/generic015h.bmp
+
+newmtl generic031b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/generic031b.bmp
+
+newmtl introdr1b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/introdr1b.bmp
+
+newmtl lab1_comp10d
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp10d.bmp
+
+newmtl lab1_comp10f
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp10f.bmp
+
+newmtl lab1_comp2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp2.bmp
+
+newmtl lab1_comp3a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp3a.bmp
+
+newmtl lab1_comp3b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp3b.bmp
+
+newmtl lab1_comp3e
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_comp3e.bmp
+
+newmtl lab1_glu1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_glu1.bmp
+
+newmtl lab1_helpad
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_helpad.bmp
+
+newmtl lab1_trim4
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/lab1_trim4.bmp
+
+newmtl medkitedge1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/medkitedge1.bmp
+
+newmtl out_grnd2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_grnd2.bmp
+
+newmtl out_pav3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_pav3.bmp
+
+newmtl out_pave2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_pave2.bmp
+
+newmtl out_roof2a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_roof2a.bmp
+
+newmtl out_w6b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_w6b.bmp
+
+newmtl out_wall2c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wall2c.bmp
+
+newmtl out_wall3a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wall3a.bmp
+
+newmtl out_wall3b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wall3b.bmp
+
+newmtl out_wall4b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wall4b.bmp
+
+newmtl out_wall7f
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wall7f.bmp
+
+newmtl out_wlk
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/out_wlk.bmp
+
+newmtl rechargeedge1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/rechargeedge1.bmp
+
+newmtl sign53a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/sign53a.bmp
+
+newmtl sign87
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/sign87.bmp
+
+newmtl silo2_brd1b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/silo2_brd1b.bmp
+
+newmtl silo2_wetdr
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/silo2_wetdr.bmp
+
+newmtl sky
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 0.250000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/sky.bmp
+
+newmtl stripes2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/stripes2.bmp
+
+newmtl tnnl_flr8
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/tnnl_flr8.bmp
+
+newmtl xcrate10a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/xcrate10a.bmp
+
+newmtl xcrate10b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/xcrate10b.bmp
+
+newmtl xcrate10c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/xcrate10c.bmp
+
+newmtl xcrate10d
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/xcrate10d.bmp
+
+newmtl {blue
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{blue.bmp
+
+newmtl {fence2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{fence2.bmp
+
+newmtl {fence3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{fence3.bmp
+
+newmtl {grate2a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{grate2a.bmp
+
+newmtl {ladder3a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{ladder3a.bmp
+
+newmtl {rail1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/{rail1.bmp
+
+newmtl ~light3b
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/~light3b.bmp
+
+newmtl ~light3c
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/~light3c.bmp
+
+newmtl ~light5a
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/local1/Downloads/newbspguy_win7_x64_release/bspguy_work/textures/~light5a.bmp

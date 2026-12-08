@@ -169,51 +169,6 @@ software renderer(yazılım tabanlı çizim) denilen zamazingoyu Türkçeye çev
 
 <h2>kaynakca</h2>
 
-
-https://ahbejarano.gitbook.io/lwjglgamedev
-
-
-
-https://sibras.github.io/OpenGL4-Tutorials/docs/Tutorials/01-Tutorial1/
-
-https://www.youtube.com/watch?v=Y_vvC2G7vRo&list=PLEETnX-uPtBUbVOok816vTl1K9vV1GgH5
-
-https://www.geeksforgeeks.org/dsa/back-face-detection-method/
-
-#### [How to make a Graphic Accelerator (AKA a 1980s GPU) from scratch] (https://www.youtube.com/watch?v=p5QsaBWuUnY)
-
-#### [Interpolation, Color, and Barycentric Coordinates](https://www.youtube.com/watch?v=y2sNnI4NrDc)
-
-#### [In Video Games, The Player Never Moves](https://www.youtube.com/watch?v=wiYTxjJjfxs)
-
-#### [The Math of Computer Graphics - TEXTURES and SAMPLERS](https://www.youtube.com/watch?v=DuQDx0ZIxa8)
-
-
-
-
-
-https://en.wikipedia.org/wiki/Guard-band_clipping
-
-https://hambup.me/pipeline/01_framebuffer/
-
-https://www.youtube.com/watch?v=ih20l3pJoeU&t=970s
-
-https://plaut.github.io/fisheye_tutorial/
-
-https://gabrielgambetta.com/computer-graphics-from-scratch/
-
-https://www.youtube.com/watch?v=qRdjl7oj9Mo
-
-https://www.youtube.com/watch?v=nvWDgBGcAIM
-
-https://natethegreat2525.github.io/projects/software_renderer/main/
-
-https://www.youtube.com/watch?v=LmQKZmQh1ZQ&list=PLpM-Dvs8t0Va-Gb0Dp4d9t8yvNFHaKH6N
-
-
-
-
-
 | Link | Ne icin Kullandim |
 |----------|----------|
 | [learnOpenGL](https://learnopengl.com/Introduction)      						 | OpenGL| 
@@ -235,7 +190,19 @@ https://www.youtube.com/watch?v=LmQKZmQh1ZQ&list=PLpM-Dvs8t0Va-Gb0Dp4d9t8yvNFHaK
 | [GhostDevLab](https://www.youtube.com/@GhostDevLab) | Yazilimsal goruntuleme|
 | [Rendering a 3D thing totally from scratch](https://www.youtube.com/watch?v=qSrGbVxCYeo&list=WL&index=6&t=505s) | Yazilimsal goruntuleme|
 | [scratchapixel](https://www.scratchapixel.com) | Yazilimsal goruntuleme|
-
-
-
-
+| [olive.c](https://www.youtube.com/watch?v=LmQKZmQh1ZQ&list=PLpM-Dvs8t0Va-Gb0Dp4d9t8yvNFHaKH6N) | Yazilimsal goruntuleme
+| [natethegreat2525](https://natethegreat2525.github.io/projects/software_renderer/main/) | Yazilimsal goruntuleme |
+| [How to make a 3D Renderer [Explained Simply]](https://www.youtube.com/watch?v=nvWDgBGcAIM)| Yazilimsal goruntuleme|
+| [Software Renderer Projesi](https://www.youtube.com/watch?v=qRdjl7oj9Mo)| Yazilimsal goruntuleme|
+| [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/) | Yazilimsal goruntuleme|
+| [plaut](https://plaut.github.io/fisheye_tutorial/)| Yazilimsal goruntuleme|
+| [javidx9/Code-It-Yourself! 3D Graphics Engine](https://www.youtube.com/watch?v=ih20l3pJoeU&t=970s)| Yazilimsal goruntuleme|
+| [Guard-band_clipping](https://en.wikipedia.org/wiki/Guard-band_clipping)| Yazilimsal goruntuleme|
+| [The Math of Computer Graphics - TEXTURES and SAMPLERS](https://www.youtube.com/watch?v=DuQDx0ZIxa8)| Yazilimsal goruntuleme|
+| [In Video Games, The Player Never Moves](https://www.youtube.com/watch?v=wiYTxjJjfxs)| Yazilimsal goruntuleme|
+|[Interpolation, Color, and Barycentric Coordinates](https://www.youtube.com/watch?v=y2sNnI4NrDc) | Yazilimsal goruntuleme|
+|[How to make a Graphic Accelerator (AKA a 1980s GPU) from scratch](https://www.youtube.com/watch?v=p5QsaBWuUnY)| Ekran karti |
+|[back-face-detection-method](https://www.geeksforgeeks.org/dsa/back-face-detection-method/)| Yazilimsal goruntuleme|
+|[thebennybox/3D Software Rendering Tutorial](https://www.youtube.com/watch?v=Y_vvC2G7vRo&list=PLEETnX-uPtBUbVOok816vTl1K9vV1GgH5)| Yazilimsal goruntuleme|
+|[OpenGL4-Tutorials](https://sibras.github.io/OpenGL4-Tutorials/docs/Tutorials/01-Tutorial1/)| OpenGL|
+|[ahbejarano_lwjglgamedev](https://ahbejarano.gitbook.io/lwjglgamedev)| OpenGL|
